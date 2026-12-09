@@ -2,5 +2,4 @@
 ```
 https://denis541.github.io/potfoliosite/
 ```
-conect 
-with
+connect 
